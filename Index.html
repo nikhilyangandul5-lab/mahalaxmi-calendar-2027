@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahalaxmi Calendar 2027 Marathi</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#fff8ed;
+color:#333;
+}
+header{
+background:#8e174d;
+color:white;
+text-align:center;
+padding:25px 10px;
+}
+header h1{margin:0;font-size:25px}
+header p{margin:8px 0 0}
+.container{
+max-width:900px;
+margin:auto;
+padding:15px;
+}
+.card{
+background:white;
+padding:18px;
+border-radius:14px;
+box-shadow:0 2px 12px #ddd;
+margin:15px 0;
+}
+select,button{
+padding:12px;
+border-radius:8px;
+border:1px solid #ddd;
+font-size:16px;
+}
+button{
+background:#8e174d;
+color:white;
+border:none;
+cursor:pointer;
+}
+.controls{
+display:flex;
+gap:10px;
+justify-content:center;
+flex-wrap:wrap;
+}
+h2{text-align:center;color:#8e174d}
+.grid{
+display:grid;
+grid-template-columns:repeat(7,1fr);
+gap:4px;
+text-align:center;
+}
+.day{
+background:#fff0f5;
+padding:12px 2px;
+border-radius:5px;
+min-height:42px;
+}
+.week{
+background:#8e174d;
+color:white;
+padding:10px 2px;
+font-size:13px;
+}
+.today{
+background:#ffcf70;
+font-weight:bold;
+}
+.info{
+background:#fff0f5;
+padding:15px;
+border-radius:10px;
+margin-top:15px;
+}
+footer{
+background:#8e174d;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:25px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🌺 महालक्ष्मी कॅलेंडर 2027 🌺</h1>
+<p>मराठी दिनदर्शिका | पंचांग | सण आणि उत्सव</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>📅 २०२७ दिनदर्शिका</h2>
+
+<div class="controls">
+<button onclick="changeMonth(-1)">❮ मागील</button>
+<select id="month" onchange="showCalendar()"></select>
+<button onclick="changeMonth(1)">पुढील ❯</button>
+</div>
+
+<h2 id="monthTitle"></h2>
+<div class="grid" id="calendar"></div>
+</div>
+
+<div class="card">
+<h2>🌙 आजची तारीख</h2>
+<div class="info" id="today"></div>
+</div>
+
+<div class="card">
+<h2>🙏 पंचांग माहिती</h2>
+<p>तिथी, नक्षत्र, योग आणि करण यांची अचूक माहिती लवकरच उपलब्ध होईल.</p>
+</div>
+
+<div class="card">
+<h2>🎉 महाराष्ट्रातील सण आणि उत्सव</h2>
+<p>२०२७ मधील सण आणि व्रतांच्या तारखा पडताळून येथे प्रकाशित केल्या जातील.</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2027 Mahalaxmi Calendar</p>
+<p>मराठी दिनदर्शिका</p>
+</footer>
+
+<script>
+const months=[
+"जानेवारी","फेब्रुवारी","मार्च","एप्रिल",
+"मे","जून","जुलै","ऑगस्ट",
+"सप्टेंबर","ऑक्टोबर","नोव्हेंबर","डिसेंबर"
+];
+
+const days=["रवि","सोम","मंगळ","बुध","गुरु","शुक्र","शनि"];
+
+let currentMonth=0;
+
+const select=document.getElementById("month");
+
+months.forEach((m,i)=>{
+let option=document.createElement("option");
+option.value=i;
+option.textContent=m;
+select.appendChild(option);
+});
+
+function showCalendar(){
+currentMonth=Number(select.value);
+
+let year=2027;
+let first=new Date(year,currentMonth,1).getDay();
+let total=new Date(year,currentMonth+1,0).getDate();
+
+document.getElementById("monthTitle").textContent=
+months[currentMonth]+" २०२७";
+
+let html="";
+
+days.forEach(d=>{
+html+=`<div class="week">${d}</div>`;
+});
+
+for(let i=0;i<first;i++){
+html+=`<div></div>`;
+}
+
+for(let d=1;d<=total;d++){
+let date=new Date(year,currentMonth,d);
+let cls="";
+if(date.toDateString()===new Date().toDateString()){
+cls="today";
+}
+html+=`<div class="day ${cls}">${d}</div>`;
+}
+
+document.getElementById("calendar").innerHTML=html;
+}
+
+function changeMonth(value){
+currentMonth=(currentMonth+value+12)%12;
+select.value=currentMonth;
+showCalendar();
+}
+
+function showToday(){
+let now=new Date();
+document.getElementById("today").innerHTML=
+"आजची इंग्रजी तारीख: "+now.toLocaleDateString("mr-IN")+
+"<br>वार: "+now.toLocaleDateString("mr-IN",{weekday:"long"});
+}
+
+showCalendar();
+showToday();
+</script>
+
+</body>
+</html>
