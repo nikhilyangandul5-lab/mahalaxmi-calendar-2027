@@ -1,40 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="mr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mahalaxmi Calendar 2027 - 12 Months Festival List</title>
-  <meta name="description" content="Mahalaxmi Calendar 2027 with complete 12 months festival list and public holidays. Mobile friendly calendar." />
+  <title>महालक्ष्मी कॅलेंडर 2027 - 12 महिन्यांची सण व सुट्ट्यांची यादी, PDF डाउनलोड</title>
+  <meta name="description" content="महालक्ष्मी कॅलेंडर 2027 मोबाईल-फ्रेंडली 12 महिन्यांचे कॅलेंडर, संपूर्ण सण व सार्वजनिक सुट्ट्यांची यादी, सर्च बॉक्स, PDF डाउनलोड आणि व्हॉट्सॲप शेअर." />
   <style>
     body {
       margin: 0;
       padding: 0;
       background: #f5f5f5;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans Devanagari", "Segoe UI", Roboto, Arial, sans-serif;
       color: #222;
+      line-height: 1.5;
     }
     .mc27-header {
       background: #8f1333;
       color: #fff;
-      padding: 14px 12px;
+      padding: 16px 12px;
       text-align: center;
       box-shadow: 0 2px 6px rgba(0,0,0,0.15);
     }
     .mc27-header h1 {
       margin: 0;
-      font-size: 20px;
+      font-size: 21px;
       font-weight: 700;
       letter-spacing: 0.3px;
     }
     .mc27-header p {
       margin: 4px 0 0;
-      font-size: 12px;
-      opacity: 0.9;
+      font-size: 12.5px;
+      opacity: 0.92;
     }
     .mc27-wrap {
-      max-width: 760px;
+      max-width: 780px;
       margin: 12px auto;
-      padding: 12px;
+      padding: 14px;
       background: #fff;
       border-radius: 8px;
       box-shadow: 0 1px 4px rgba(0,0,0,0.08);
@@ -43,6 +44,54 @@
     .mc27-wrap *, .mc27-wrap *::before, .mc27-wrap *::after {
       box-sizing: border-box;
     }
+
+    /* Action Bar: Search + PDF + Share */
+    .mc27-tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      align-items: center;
+    }
+    .mc27-search {
+      flex: 1 1 200px;
+      padding: 9px 12px;
+      border: 1px solid #d4b0b9;
+      border-radius: 6px;
+      font-size: 13px;
+      outline: none;
+    }
+    .mc27-search:focus {
+      border-color: #8f1333;
+      box-shadow: 0 0 0 2px rgba(143, 19, 51, 0.12);
+    }
+    .mc27-btn {
+      padding: 9px 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+      color: #fff;
+      transition: opacity 0.15s ease;
+    }
+    .mc27-btn:hover { opacity: 0.9; }
+    .btn-pdf { background: #8f1333; }
+    .btn-wa { background: #16a34a; }
+    .btn-share { background: #334155; }
+
+    .mc27-search-info {
+      font-size: 12px;
+      color: #8f1333;
+      margin-bottom: 8px;
+      font-weight: 600;
+      display: none;
+    }
+
     .mc27-nav {
       display: flex;
       flex-wrap: wrap;
@@ -119,17 +168,16 @@
     .mc27-grid th {
       background: #750f29;
       color: #fff;
-      font-size: 10px;
+      font-size: 11px;
       font-weight: 700;
       padding: 6px 2px;
       text-align: center;
       border: 1px solid #a03853;
-      letter-spacing: 0.3px;
     }
     .mc27-grid td {
       border: 1px solid #e5e7eb;
       vertical-align: top;
-      height: 54px;
+      height: 56px;
       padding: 3px;
       font-size: 11px;
       background: #fff;
@@ -142,13 +190,13 @@
     }
     .mc27-day {
       font-weight: 700;
-      font-size: 11px;
+      font-size: 12px;
       margin-bottom: 2px;
       line-height: 1.1;
     }
     .mc27-ev {
       font-size: 8.5px;
-      line-height: 1.15;
+      line-height: 1.2;
       display: block;
       margin-top: 2px;
       color: #8f1333;
@@ -162,7 +210,7 @@
       border-top: 1px solid #e5e7eb;
     }
     .mc27-fest-title {
-      font-size: 12px;
+      font-size: 12.5px;
       font-weight: 700;
       color: #8f1333;
       margin: 0 0 6px;
@@ -173,7 +221,7 @@
       list-style: none;
     }
     .mc27-fest-ul li {
-      font-size: 11.5px;
+      font-size: 12px;
       padding: 4px 0;
       border-bottom: 1px dashed #e2e8f0;
       display: flex;
@@ -186,15 +234,41 @@
     .fest-date {
       font-weight: 700;
       color: #8f1333;
-      min-width: 58px;
+      min-width: 72px;
     }
     .fest-name {
       color: #222;
     }
 
+    /* Article Section */
+    .mc27-article {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 2px solid #f0e1e5;
+    }
+    .mc27-article h2 {
+      font-size: 18px;
+      color: #8f1333;
+      margin: 0 0 8px;
+    }
+    .mc27-article h3 {
+      font-size: 15px;
+      color: #333;
+      margin: 14px 0 6px;
+    }
+    .mc27-article p, .mc27-article li {
+      font-size: 13.5px;
+      color: #333;
+      line-height: 1.7;
+    }
+    .mc27-article ul {
+      padding-left: 18px;
+      margin: 6px 0 12px;
+    }
+
     .mc27-footer {
       text-align: center;
-      font-size: 11px;
+      font-size: 11.5px;
       color: #666;
       padding: 14px 10px;
     }
@@ -202,14 +276,14 @@
     @media (max-width: 480px) {
       .mc27-wrap {
         margin: 6px;
-        padding: 8px;
+        padding: 10px;
       }
       .mc27-grid td {
-        height: 48px;
+        height: 50px;
         padding: 2px;
       }
       .mc27-day {
-        font-size: 10px;
+        font-size: 10.5px;
       }
       .mc27-ev {
         font-size: 7.5px;
@@ -218,127 +292,186 @@
         font-size: 13px;
         padding: 9px 10px;
       }
+      .mc27-btn {
+        flex: 1 1 auto;
+        justify-content: center;
+        font-size: 12px;
+      }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .mc27-tools, .mc27-nav, .mc27-footer { display: none !important; }
+      .mc27-wrap { box-shadow: none; margin: 0; padding: 0; max-width: 100%; }
+      .mc27-body { display: block !important; }
+      .mc27-month { page-break-inside: avoid; margin-bottom: 14px; }
+      .mc27-head::after { content: "" !important; }
     }
   </style>
 </head>
 <body>
 
   <header class="mc27-header">
-    <h1>Mahalaxmi Calendar 2027</h1>
-    <p>12 Months Festival &amp; Holidays List</p>
+    <h1>महालक्ष्मी कॅलेंडर 2027</h1>
+    <p>12 महिन्यांचे कॅलेंडर, सण आणि सार्वजनिक सुट्ट्यांची यादी</p>
   </header>
 
   <main class="mc27-wrap">
-    <div class="mc27-nav" id="mc27Nav">
-      <span class="mc27-nav-label">2027 Months:</span>
+    <!-- सर्च, PDF डाउनलोड आणि शेअर बार -->
+    <div class="mc27-tools">
+      <input type="text" id="mc27Search" class="mc27-search" placeholder="सण किंवा महिना शोधा (उदा. दिवाळी, होळी, मार्च)..." />
+      <button type="button" class="mc27-btn btn-pdf" onclick="downloadCalendarPDF()">PDF डाउनलोड</button>
+      <a href="#" id="mc27WaBtn" class="mc27-btn btn-wa" target="_blank" rel="noopener">व्हॉट्सॲप</a>
+      <button type="button" class="mc27-btn btn-share" onclick="shareCalendar()">शेअर करा</button>
     </div>
 
+    <div id="mc27SearchInfo" class="mc27-search-info"></div>
+
+    <!-- महिन्यांचे क्विक-जंप बटन्स -->
+    <div class="mc27-nav" id="mc27Nav">
+      <span class="mc27-nav-label">2027 महिने:</span>
+    </div>
+
+    <!-- 12 महिन्यांचे कॅलेंडर -->
     <div id="mc27Container"></div>
+
+    <!-- मराठी लेख (Article Section) -->
+    <article class="mc27-article">
+      <h2>महालक्ष्मी कॅलेंडर 2027 – संपूर्ण माहिती आणि सणांची यादी</h2>
+      <p>
+        महालक्ष्मी कॅलेंडर 2027 हे खास मराठी वाचकांसाठी सोप्या आणि मोबाईल-फ्रेंडली डिझाइनमध्ये तयार करण्यात आले आहे. या एकाच पेजवर तुम्ही जानेवारी ते डिसेंबर 2027 या सर्व 12 महिन्यांच्या तारखा, प्रमुख सण आणि सार्वजनिक सुट्ट्या सहज पाहू शकता.
+      </p>
+
+      <h3>या 2027 कॅलेंडरची मुख्य वैशिष्ट्ये</h3>
+      <ul>
+        <li><strong>मोबाईल-फ्रेंडली डिझाइन:</strong> कोणत्याही स्मार्टफोन किंवा टॅबलेटवर अतिशय स्पष्ट आणि जलद उघडते.</li>
+        <li><strong>सर्च बॉक्स:</strong> कोणताही सण (उदा. <em>दिवाळी</em>, <em>गुढीपाडवा</em>, <em>गणेश चतुर्थी</em>) किंवा महिन्याचे नाव टाईप करून लगेच तारीख शोधा.</li>
+        <li><strong>मोफत PDF डाउनलोड:</strong> वर दिलेल्या <em>PDF डाउनलोड</em> बटनावर क्लिक करून संपूर्ण 12 महिन्यांचे कॅलेंडर PDF मध्ये सेव्ह किंवा प्रिंट करा.</li>
+        <li><strong>सहज शेअरिंग:</strong> व्हॉट्सॲप किंवा शेअर बटनाद्वारे हे कॅलेंडर तुमच्या मित्रांना आणि कुटुंबीयांना लगेच पाठवा.</li>
+      </ul>
+
+      <h3>2027 मधील प्रमुख सण</h3>
+      <p>
+        सन 2027 मध्ये <strong>मकर संक्रांत</strong> 15 जानेवारी रोजी, <strong>होळी / धूलिवंदन</strong> 22 मार्च रोजी, <strong>गुढीपाडवा</strong> 7 एप्रिल रोजी, <strong>रक्षाबंधन</strong> 17 ऑगस्ट रोजी, <strong>गणेश चतुर्थी</strong> 4 सप्टेंबर रोजी, <strong>दसरा</strong> 10 ऑक्टोबर रोजी आणि <strong>दिवाळी (लक्ष्मीपूजन)</strong> 29 ऑक्टोबर रोजी साजरी केली जाईल.
+      </p>
+
+      <h3>कॅलेंडर PDF कसे डाउनलोड करावे?</h3>
+      <p>
+        पेजच्या वरच्या बाजूला असलेल्या <strong>PDF डाउनलोड</strong> बटनावर क्लिक करा. प्रिंट विंडो उघडल्यावर <em>Destination</em> मध्ये <strong>Save as PDF</strong> निवडा आणि <strong>Save</strong> वर टॅप करा. सर्व 12 महिने आणि सणांची यादी एका स्वच्छ PDF फाईलमध्ये सेव्ह होईल.
+      </p>
+    </article>
   </main>
 
   <footer class="mc27-footer">
-    &copy; 2027 Mahalaxmi Calendar
+    &copy; 2027 महालक्ष्मी कॅलेंडर | मोबाईल फ्रेंडली मराठी आवृत्ती
   </footer>
 
   <script>
   (function() {
     const monthsData = [
       {
-        short: "Jan", name: "January 2027",
+        short: "जाने", name: "जानेवारी 2027",
         events: {
-          1: "New Year",
-          14: "Lohri / Bhogi",
-          15: "Makar Sankranti / Pongal",
-          26: "Republic Day"
+          1: "नववर्षारंभ",
+          14: "भोगी / लोहरी",
+          15: "मकर संक्रांत / पोंगल",
+          26: "प्रजासत्ताक दिन"
         }
       },
       {
-        short: "Feb", name: "February 2027",
+        short: "फेब्रु", name: "फेब्रुवारी 2027",
         events: {
-          11: "Vasant Panchami",
-          19: "Shivaji Maharaj Jayanti"
+          11: "वसंत पंचमी",
+          19: "छत्रपती शिवाजी महाराज जयंती"
         }
       },
       {
-        short: "Mar", name: "March 2027",
+        short: "मार्च", name: "मार्च 2027",
         events: {
-          6: "Maha Shivaratri",
-          21: "Holika Dahan",
-          22: "Holi / Dhulivandan"
+          6: "महाशिवरात्री",
+          21: "होलिका दहन",
+          22: "होळी / धूलिवंदन"
         }
       },
       {
-        short: "Apr", name: "April 2027",
+        short: "एप्रिल", name: "एप्रिल 2027",
         events: {
-          7: "Gudi Padwa / Ugadi",
-          14: "Ambedkar Jayanti",
-          15: "Ram Navami",
-          20: "Hanuman Jayanti"
+          7: "गुढीपाडवा / उगादी",
+          14: "डॉ. बाबासाहेब आंबेडकर जयंती",
+          15: "राम नवमी",
+          20: "हनुमान जयंती"
         }
       },
       {
-        short: "May", name: "May 2027",
+        short: "मे", name: "मे 2027",
         events: {
-          1: "Maharashtra Day / Labour Day",
-          9: "Akshaya Tritiya",
-          20: "Buddha Purnima"
+          1: "महाराष्ट्र दिन / कामगार दिन",
+          9: "अक्षय्य तृतीया",
+          20: "बुद्ध पौर्णिमा"
         }
       },
       {
-        short: "Jun", name: "June 2027",
+        short: "जून", name: "जून 2027",
         events: {
-          19: "Vat Purnima"
+          19: "वटपौर्णिमा"
         }
       },
       {
-        short: "Jul", name: "July 2027",
+        short: "जुलै", name: "जुलै 2027",
         events: {
-          18: "Guru Purnima"
+          18: "गुरुपौर्णिमा"
         }
       },
       {
-        short: "Aug", name: "August 2027",
+        short: "ऑगस्ट", name: "ऑगस्ट 2027",
         events: {
-          7: "Nag Panchami",
-          15: "Independence Day",
-          17: "Raksha Bandhan",
-          25: "Janmashtami"
+          7: "नागपंचमी",
+          15: "स्वातंत्र्य दिन",
+          17: "रक्षाबंधन",
+          25: "कृष्ण जन्माष्टमी"
         }
       },
       {
-        short: "Sep", name: "September 2027",
+        short: "सप्टें", name: "सप्टेंबर 2027",
         events: {
-          4: "Ganesh Chaturthi",
-          14: "Anant Chaturdashi"
+          4: "गणेश चतुर्थी",
+          14: "अनंत चतुर्दशी"
         }
       },
       {
-        short: "Oct", name: "October 2027",
+        short: "ऑक्टो", name: "ऑक्टोबर 2027",
         events: {
-          2: "Gandhi Jayanti",
-          10: "Dussehra / Vijayadashami",
-          29: "Diwali / Lakshmi Pujan"
+          2: "महात्मा गांधी जयंती",
+          10: "दसरा / विजयादशमी",
+          29: "दिवाळी / लक्ष्मीपूजन"
         }
       },
       {
-        short: "Nov", name: "November 2027",
+        short: "नोव्हें", name: "नोव्हेंबर 2027",
         events: {
-          1: "Bhai Dooj",
-          14: "Children's Day / Guru Nanak Jayanti"
+          1: "भाऊबीज",
+          14: "बालदिन / गुरुनानक जयंती"
         }
       },
       {
-        short: "Dec", name: "December 2027",
+        short: "डिसें", name: "डिसेंबर 2027",
         events: {
-          25: "Christmas",
-          31: "New Year's Eve"
+          25: "नाताळ (ख्रिसमस)",
+          31: "वर्षाचा शेवटचा दिवस"
         }
       }
     ];
 
-    const days = ["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"];
+    const days = ["रवि", "सोम", "मंगळ", "बुध", "गुरु", "शुक्र", "शनि"];
     const nav = document.getElementById("mc27Nav");
     const container = document.getElementById("mc27Container");
+    const searchInput = document.getElementById("mc27Search");
+    const searchInfo = document.getElementById("mc27SearchInfo");
+
+    // व्हॉट्सॲप शेअर लिंक
+    const pageUrl = window.location.href;
+    const shareText = "महालक्ष्मी कॅलेंडर 2027 (12 महिन्यांची सण व सुट्ट्यांची यादी आणि PDF): " + pageUrl;
+    document.getElementById("mc27WaBtn").href = "https://api.whatsapp.com/send?text=" + encodeURIComponent(shareText);
 
     function openMonth(idx, scroll) {
       document.querySelectorAll(".mc27-month").forEach((el, i) => {
@@ -364,6 +497,7 @@
       const wrap = document.createElement("div");
       wrap.className = "mc27-month" + (idx === 0 ? " open" : "");
       wrap.id = "mc27-m-" + idx;
+      wrap.dataset.search = (m.name + " " + m.short + " " + Object.values(m.events).join(" ")).toLowerCase();
 
       const head = document.createElement("div");
       head.className = "mc27-head";
@@ -413,15 +547,14 @@
 
       tableHTML += `</tr></tbody></table></div>`;
 
-      // Festival List section below the calendar
       const eventDates = Object.keys(m.events).map(Number).sort((a, b) => a - b);
-      tableHTML += `<div class="mc27-fest-list"><div class="mc27-fest-title">${m.name} – Festivals &amp; Holidays</div><ul class="mc27-fest-ul">`;
+      tableHTML += `<div class="mc27-fest-list"><div class="mc27-fest-title">${m.name} – सण आणि सुट्ट्या</div><ul class="mc27-fest-ul">`;
       if (eventDates.length > 0) {
         eventDates.forEach(day => {
           tableHTML += `<li><span class="fest-date">${day} ${m.short}</span><span class="fest-name">${m.events[day]}</span></li>`;
         });
       } else {
-        tableHTML += `<li><span class="fest-name">No major festivals added.</span></li>`;
+        tableHTML += `<li><span class="fest-name">कोणतेही प्रमुख सण नोंदवलेले नाहीत.</span></li>`;
       }
       tableHTML += `</ul></div>`;
 
@@ -430,6 +563,57 @@
       wrap.appendChild(body);
       container.appendChild(wrap);
     });
+
+    // लाईव्ह सर्च फिल्टर
+    searchInput.addEventListener("input", function() {
+      const q = this.value.trim().toLowerCase();
+      let matches = 0;
+      document.querySelectorAll(".mc27-month").forEach((el, i) => {
+        if (!q) {
+          el.style.display = "block";
+          el.classList.toggle("open", i === 0);
+        } else if (el.dataset.search.includes(q)) {
+          el.style.display = "block";
+          el.classList.add("open");
+          matches++;
+        } else {
+          el.style.display = "none";
+        }
+      });
+      if (q) {
+        searchInfo.style.display = "block";
+        searchInfo.textContent = matches > 0
+          ? `"${this.value.trim()}" साठी ${matches} महिना(ने) सापडले.`
+          : `"${this.value.trim()}" साठी काहीही सापडले नाही.`;
+      } else {
+        searchInfo.style.display = "none";
+      }
+    });
+
+    // PDF आणि शेअर फंक्शन्स
+    window.downloadCalendarPDF = function() {
+      document.querySelectorAll(".mc27-month").forEach(el => {
+        el.style.display = "block";
+        el.classList.add("open");
+      });
+      window.print();
+    };
+
+    window.shareCalendar = function() {
+      if (navigator.share) {
+        navigator.share({
+          title: "महालक्ष्मी कॅलेंडर 2027",
+          text: "महालक्ष्मी कॅलेंडर 2027 – 12 महिन्यांची सण व सुट्ट्यांची यादी आणि PDF!",
+          url: window.location.href
+        }).catch(() => {});
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(window.location.href).then(() => {
+          alert("कॅलेंडर लिंक कॉपी झाली! आता तुम्ही कुठेही पेस्ट करून शेअर करू शकता.");
+        });
+      } else {
+        alert("लिंक: " + window.location.href);
+      }
+    };
   })();
   </script>
 </body>
